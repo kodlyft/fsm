@@ -101,29 +101,30 @@
   dependencies:
     css-tree "^3.0.0"
 
-"@capacitor/android@^8.5.0":
-  version "8.5.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-8.5.0.tgz#1fa7c7eb00b6600df1f346b6548869670e6cd0d3"
-  integrity sha512-Rb3prJeQiTp0pQhSSOReJuG9VgibOGMG4ECs+UhMwr6TCCHZ3NCZO811bDA0HxD0xrT/gCrJAsY5yfEATu84JQ==
+"@capacitor/android@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-9.0.0.tgz#7faa3f5586ca5dd0d8ae8e3616515828c02db993"
+  integrity sha512-Utw6UPfVUytTRgcaN7ijBci8YJGLqQnzpvfYIvmSwjm/3h4i9AHoUNlae+rlCoDbgXfVTYpoCkH9Z+hthLZDmQ==
 
-"@capacitor/app@^8.1.1":
-  version "8.1.1"
-  resolved "https://registry.yarnpkg.com/@capacitor/app/-/app-8.1.1.tgz#af00649d0c7799ec83469b1c4ada921f9933a77e"
-  integrity sha512-xM2ZTX5jK60tFtmjsmJv+Cdj1Qsb6NcavkqmdEnCPQBeya9oKhamZJxYOnQNj1ZvcJM7sWfG6BEtSLx42pisbA==
+"@capacitor/app@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/app/-/app-9.0.2.tgz#0c45a3782726b27f2e23eefdda23926e98389d2b"
+  integrity sha512-uTlqFQC+bEBcTyH04CuxlObCEpM4vckKTsydJmt7jZViKv/+j1unhqIRI85EPB7DBnEDq+mfJBKksvdEEfJMqA==
 
-"@capacitor/camera@^8.2.3":
-  version "8.2.3"
-  resolved "https://registry.yarnpkg.com/@capacitor/camera/-/camera-8.2.3.tgz#36746029434b58adc83174bf9a5da87d04c5f5d9"
-  integrity sha512-x9Pl5UgvrZyU5Hl53Fly9f6u019hhgN+gSdDgi+WygxK9DUVuYKjigplOXz3VJQ9m8ttUSjqN/rAC3JVnyEzcA==
+"@capacitor/camera@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/camera/-/camera-9.0.0.tgz#c1d1cb90f2403752b514a34d86266711c2ef5dd4"
+  integrity sha512-Q4kC52z28+6GUTOc8UgM4gcCWvHnFNYRgeta2HbTbUvVO6DguRYhSK95n5EL7g83gKvgYHQzGYJPodckFLBfcg==
 
-"@capacitor/cli@^8.5.0":
-  version "8.5.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-8.5.0.tgz#655bbdec95997ee723fecc1d326a08517b4eaf9f"
-  integrity sha512-rLdzMUM5QV4WITcqoWv04p32i14BXgUH2diqEH6MWQlWaJfiyNrvOyt/+d5vHAfOxOm1klBu637VDEobctlwBA==
+"@capacitor/cli@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-9.0.0.tgz#529b91ea3ddc20aa5b64bca09c52d7e13688af38"
+  integrity sha512-TrhLREreSMRntQeQd2vNJRgj8JkI6oELhjvSYQihA9Otjek76gd+gbG248+xKUBXwb0q6YDm+eRceC+KnFDbIg==
   dependencies:
     "@ionic/cli-framework-output" "^2.2.8"
     "@ionic/utils-subprocess" "^3.0.1"
     "@ionic/utils-terminal" "^2.3.5"
+    agent-cli-detector "^0.1.7"
     commander "^12.1.0"
     debug "^4.4.0"
     env-paths "^2.2.0"
@@ -137,67 +138,67 @@
     semver "^7.6.3"
     tar "^7.5.3"
     tslib "^2.8.1"
-    xcode "^3.0.1"
+    xcode "^4.0.0"
     xml2js "^0.6.2"
 
-"@capacitor/core@^8.5.0":
-  version "8.5.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-8.5.0.tgz#425893fddd7fff93dcf2d784677c45643602987b"
-  integrity sha512-Ca4krtqH1hothjtBIwf2J2TW7IhYq1ujp8QeItTiJohNsqij8ja2DYYH3DU0l8RmxCWaBAFTGA2TgOgOMCSNsQ==
+"@capacitor/core@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-9.0.0.tgz#4999fc2f486c98350c065594e772d23d8c6b9a90"
+  integrity sha512-LbXWyB/KpqpKUxabIkhEK7KRjkNXaX8IBwm5zQyCpDbL2FAS6XNGmfyoSl+X6Mg4+z5XUYJXWYO3GAVx5QZRMQ==
   dependencies:
     tslib "^2.1.0"
 
-"@capacitor/geolocation@^8.2.2":
-  version "8.2.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/geolocation/-/geolocation-8.2.2.tgz#e8d809c397bd61d6a2049c0813513e18ab702847"
-  integrity sha512-X8ryw6CfL4LspJnnfVL4++DUKKZVfdUIA9JljWVRljEDIQxZQZtz6xf7qstht+ymc+le6oa5EaUChVA6KsCYlA==
+"@capacitor/geolocation@^8.2.6":
+  version "8.2.6"
+  resolved "https://registry.yarnpkg.com/@capacitor/geolocation/-/geolocation-8.2.6.tgz#254a24321721a2e715393471558810024d7e0774"
+  integrity sha512-LT31GtZfV54ZsWEJXNZzdU7tlKbE8rnjPAW+gM/zJQOHK8UTmbHpZJD74S7TkH4RVs5ycKxWI8sZL3MeMEJhIQ==
   dependencies:
     "@capacitor/synapse" "^1.0.4"
 
-"@capacitor/haptics@^8.0.0":
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/haptics/-/haptics-8.0.2.tgz#821d2687b81ff8855327273314d0d146476f069f"
-  integrity sha512-c2hZzRR5Fk1tbTvhG1jhh2XBAf3EhnIerMIb2sl7Mt41Gxx1fhBJFDa0/BI1IbY4loVepyyuqNC9820/GZuoWQ==
+"@capacitor/haptics@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/haptics/-/haptics-9.0.0.tgz#370fafa449c1fe903c8949ecf7e65ac9c29a7c90"
+  integrity sha512-WQCYaUm8Mq84JeB7vhfnChZuNjSZsTMa8hYRNhsEVwPKCuToMx3kKe3E2l6p21PjA1eeaEpbG2WXIf3uXjhIbw==
 
-"@capacitor/ios@^8.5.0":
-  version "8.5.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-8.5.0.tgz#d21c99b50119e586ca08b25e7630396db6fcf91f"
-  integrity sha512-7k1TfohJu5BzRXc1F3g04Q8QQ0fyQgms6h1AvhnHb04VaNr9EdHOx03hL8O+OigEKMQnyJd1ZOjTPPNHCqL5Yw==
+"@capacitor/ios@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-9.0.0.tgz#00baf109cf3c5c009602d2e7c2c95743ce8db185"
+  integrity sha512-7gpian5iCiUzWNDFbPDEr9Du7cyvgwLR1+bG2gbaow0hyscW1Smg0gihtFtyf4L2ojLy69+1wrgIJYa9RPzQ3Q==
 
-"@capacitor/keyboard@^8.0.5":
-  version "8.0.5"
-  resolved "https://registry.yarnpkg.com/@capacitor/keyboard/-/keyboard-8.0.5.tgz#7ec60f27749b04aeba16f7ec232e7947f4e59f94"
-  integrity sha512-oFXygC4eKYA5l2MdpTR06L2M/4x6e2SLD5yS1T9+UBDKTkzyvhWKEhbYLUaTIBPpLKqlfGudJw1X73S1H9eUzQ==
+"@capacitor/keyboard@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/keyboard/-/keyboard-9.0.0.tgz#b9604c776e4f447fb3d9e9677cadc209ace10bba"
+  integrity sha512-A/JPuJgqAlBVvcN6e/xVcblVMmzq7GWyPE3/bd4SrnpOs9w+M22MHPV0qMuv61+xQRLcm17bQDWh0rXShvnpTw==
 
-"@capacitor/local-notifications@^8.3.1":
-  version "8.3.1"
-  resolved "https://registry.yarnpkg.com/@capacitor/local-notifications/-/local-notifications-8.3.1.tgz#16b1387c5fb1dad0e136da4154f17f50180d2cbb"
-  integrity sha512-F7zu/+p/mIR958YP4axOkeI5hBKRaXDyYjbNPrAil2wWfd7OxScPSTvP9t85NpQ0eULVRu0/sntoxOg6ck477A==
+"@capacitor/local-notifications@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/local-notifications/-/local-notifications-9.0.0.tgz#556f103dfd25bf6724dc60ee89c9fa1db8878353"
+  integrity sha512-yWewzHPjC/RK6Uw/plFL94p5mUCS9is3SdEhBXnqBnq7VPyzzTq+IhUR28iFeEWNpQFMuvuN0rQF4WKBuMTeNw==
 
-"@capacitor/network@^8.0.0":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@capacitor/network/-/network-8.0.1.tgz#463b2639db2a5a0837f3ae0c0e2ed3f46ce1bb0e"
-  integrity sha512-9xK/FHFmzKGanB6BdoSZOzXk8vF0OFVQSQ4PAsIrzAzLuXHryO317qy8dcHVpgxYeuZq2noI0My9z1DvVDi/9w==
+"@capacitor/network@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/network/-/network-9.0.2.tgz#6ff61eeb794929c6f511cf49de3fb595f6dcd298"
+  integrity sha512-BEox9y702NcYx5CmOcoVnAI5BYAhf8tAL7fGmg3dkk4avUh3en97cTPgRsHBPy7IlJPJCrT1u+yVttaNBR0OGw==
 
-"@capacitor/preferences@^8.0.0":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@capacitor/preferences/-/preferences-8.0.1.tgz#9924997d694242a5f378e9ddba9711ad1ca611dc"
-  integrity sha512-T6no3ebi79XJCk91U3Jp/liJUwgBdvHR+s6vhvPkPxSuch7z3zx5Rv1bdWM6sWruNx+pViuEGqZvbfCdyBvcHQ==
+"@capacitor/preferences@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/preferences/-/preferences-9.0.2.tgz#70eb510e7e741533d1f071df9d891e94396ad543"
+  integrity sha512-erygUSk9qOgDEmaKlxPGCtKjbVDnaO+EOBeNJCIycS5ohGKMipMz2pfCqPNQwqFT+DUVMVIZU11nq9t/h+k9pQ==
 
-"@capacitor/push-notifications@^8.1.2":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/push-notifications/-/push-notifications-8.1.2.tgz#d7340d9c81f46500cdb61ecaeb45cc21542a689f"
-  integrity sha512-TQl4XxqJfNF+KbSYBFMXYYT5WXUaleVKXlByhh/8+KySMVNjp+l5OqAUoGe/sY1IAnGXEuUeCjA/WLZEVvGwrA==
+"@capacitor/push-notifications@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/push-notifications/-/push-notifications-9.0.2.tgz#9436157ddceb419fa4923ec9096284435484fb74"
+  integrity sha512-OIQ84EOjeUSX8ioPu9cZ8X6sh2+phWrQ6oFt6U4/+VbhZwfvz5F+eZBol5hd6++P2P3/2N4iqwPNpGrA73X7XA==
 
-"@capacitor/splash-screen@^8.0.2":
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/splash-screen/-/splash-screen-8.0.2.tgz#52b5fac8a1178167f344f1330b6f607426a56b39"
-  integrity sha512-0C6rYScr13WfAE9nPl4ScOQynmjFv9NT3Th+RZkD4ezYHmER6mcl1/lDYsv7jg3Rj3FOvLrlTlmNkUrr83kZzQ==
+"@capacitor/splash-screen@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/splash-screen/-/splash-screen-9.0.2.tgz#42516de7cc0d8d92207ad8dc36fc9591a8a42b7b"
+  integrity sha512-QqgT53tX5Pi1GcdDdvjUAX5bV3sn5+ULZh+F53VIpYvc+vh804zkcgoGYHHFxfv/dicXe+mYZ/YX3r1ZKaFwTA==
 
-"@capacitor/status-bar@^8.0.3":
-  version "8.0.3"
-  resolved "https://registry.yarnpkg.com/@capacitor/status-bar/-/status-bar-8.0.3.tgz#b638524f021cb3147e6f36ad55e7e5171aee4fd6"
-  integrity sha512-csSpfNeN49Hx9JaQBSJEIiEbOLtXg3kcc2IpScq2fu5L520h3AWEvsxoH8Srk1jxfRKepaJ4S4sqSC3foI4AgA==
+"@capacitor/status-bar@^9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@capacitor/status-bar/-/status-bar-9.0.2.tgz#ff72b808adcb4002eb4648c49a2c8893e3b6ca62"
+  integrity sha512-hfk/eZ6B6BolsfbR6mtZmzf/5gNoCKsMb2Bn0gg8fDNLcCLoxETOFv5LcWH9VnptlkNQNrPcdGlYv+vdTc8eng==
 
 "@capacitor/synapse@^1.0.4":
   version "1.0.4"
@@ -667,13 +668,13 @@
     debug "^4.0.0"
     tslib "^2.0.1"
 
-"@ionic/core@9.0.0":
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/@ionic/core/-/core-9.0.0.tgz#4b9d8987d6e39c8e0a98d4b8676536ed68e9e665"
-  integrity sha512-ouHmLIdyP0vTV0PK/kj0QNtQTcDjyoWi2vKRaCkwj0xY3oU9qq3lB0N6w3Cm93ol0inBuXgn3/IN71BTp88c+g==
+"@ionic/core@9.0.14":
+  version "9.0.14"
+  resolved "https://registry.yarnpkg.com/@ionic/core/-/core-9.0.14.tgz#4dbd21766c5eec5351ecb241e42cd923014fbc42"
+  integrity sha512-l6ejZDw62pd+iIhLOJlTEss8fSCosLpvUP/JLPFrzZ8yvzxgwPdn/1njOCCapcvxp1+Jk8xCIxqEcPCiJiuCeg==
   dependencies:
-    "@stencil/core" "^4.43.5"
-    ionicons "^8.1.0"
+    "@stencil/core" "^4.45.5"
+    ionicons "^8.1.1"
     tslib "^2.1.0"
 
 "@ionic/utils-array@2.1.6":
@@ -751,21 +752,21 @@
     untildify "^4.0.0"
     wrap-ansi "^7.0.0"
 
-"@ionic/vue-router@^9.0.0":
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/@ionic/vue-router/-/vue-router-9.0.0.tgz#4f4822a155a90640f4a19ec06fe92d600eafd629"
-  integrity sha512-vCR+Do6wx5UPvItXSeMj1wc5l5Xu+hg2iGGJHUvseO6b8KwqdSNezTHyCdlA8/utaI5W5u//R9T+ke+xNBmu6A==
+"@ionic/vue-router@^9.0.14":
+  version "9.0.14"
+  resolved "https://registry.yarnpkg.com/@ionic/vue-router/-/vue-router-9.0.14.tgz#e849d4aec3e560bdbca4d36298d4f594607ad5be"
+  integrity sha512-RFybWnPwbuXxs/go8IUhKedOt++Cjb4cZLs3mREYj26CupMv1Qbd9NxcGz5qMpOxfdEbP7j1CcoCwXzFNgjHeg==
   dependencies:
-    "@ionic/vue" "9.0.0"
+    "@ionic/vue" "9.0.14"
 
-"@ionic/vue@9.0.0", "@ionic/vue@^9.0.0":
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/@ionic/vue/-/vue-9.0.0.tgz#ba141a114953f719b2e15591579d32044defef0e"
-  integrity sha512-k679QcbbtUrfMWrbhv/37n3MT5DFW26lOXG550F8E6DlkKckjbiAOH+IsJ9gthYUWD2QuypldGwZGesk1kT6sg==
+"@ionic/vue@9.0.14", "@ionic/vue@^9.0.14":
+  version "9.0.14"
+  resolved "https://registry.yarnpkg.com/@ionic/vue/-/vue-9.0.14.tgz#b2507a0c5a2eaa3a6472beed2a61d30ed36bd542"
+  integrity sha512-EW/CVbhzcEW4Rpp0rbb6mLlgSxkcrKkrVfcTK4y+y0cnQkulJjzfGotinrlZUzDLbwFSZ+oGo9u6MT+5y2p7xw==
   dependencies:
-    "@ionic/core" "9.0.0"
-    "@stencil/vue-output-target" "0.14.1"
-    ionicons "^8.0.13"
+    "@ionic/core" "9.0.14"
+    "@stencil/vue-output-target" "0.14.7"
+    ionicons "^8.1.1"
 
 "@isaacs/cliui@^8.0.2":
   version "8.0.2"
@@ -1143,10 +1144,24 @@
     "@rollup/rollup-win32-arm64-msvc" "4.44.0"
     "@rollup/rollup-win32-x64-msvc" "4.44.0"
 
-"@stencil/vue-output-target@0.14.1":
-  version "0.14.1"
-  resolved "https://registry.yarnpkg.com/@stencil/vue-output-target/-/vue-output-target-0.14.1.tgz#c5f6d11f5dfefb0e9a9fb385ef14a177f7e71074"
-  integrity sha512-mtqpYVsdopTbMK0eAmyNa2+MuuhiZgJcrBt1hihEERyG0vtDqcaYkqNz+sYSvA0iK3tTGs5vOUPOd1HU1w9D7w==
+"@stencil/core@^4.45.5":
+  version "4.45.6"
+  resolved "https://registry.yarnpkg.com/@stencil/core/-/core-4.45.6.tgz#2376afe7fbfcd03f17b438537e861819783a5d9b"
+  integrity sha512-nmg+4zTPOc691c4+ZJvjuGBghGWLS98H23CtHWrry9tWWhCzXIsXnB3qwNB3Mr1xJcTDNiWitMclW7jxD7H1+g==
+  optionalDependencies:
+    "@rollup/rollup-darwin-arm64" "4.44.0"
+    "@rollup/rollup-darwin-x64" "4.44.0"
+    "@rollup/rollup-linux-arm64-gnu" "4.44.0"
+    "@rollup/rollup-linux-arm64-musl" "4.44.0"
+    "@rollup/rollup-linux-x64-gnu" "4.44.0"
+    "@rollup/rollup-linux-x64-musl" "4.44.0"
+    "@rollup/rollup-win32-arm64-msvc" "4.44.0"
+    "@rollup/rollup-win32-x64-msvc" "4.44.0"
+
+"@stencil/vue-output-target@0.14.7":
+  version "0.14.7"
+  resolved "https://registry.yarnpkg.com/@stencil/vue-output-target/-/vue-output-target-0.14.7.tgz#04f329e35aaf2264c8406bbaec0c5f3a96b073f6"
+  integrity sha512-otE09Jzgd7+eRAApsvCsIIv+Yv+GakJrofd9gXA5dXbgIfK+nqWIMoYD4HlrXVKjI8KbUvPBuFdAQ8J3tqTVjg==
 
 "@tailwindcss/node@4.3.2":
   version "4.3.2"
@@ -1708,6 +1723,11 @@ acorn@^8.16.0:
   version "8.16.0"
   resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.16.0.tgz#4ce79c89be40afe7afe8f3adb902a1f1ce9ac08a"
   integrity sha512-UVJyE9MttOsBQIDKw1skb9nAwQuR5wuGD3+82K6JgJlm/Y+KI92oNsMNGZCYdDsVtRHSak0pcV5Dno5+4jh9sw==
+
+agent-cli-detector@^0.1.7:
+  version "0.1.8"
+  resolved "https://registry.yarnpkg.com/agent-cli-detector/-/agent-cli-detector-0.1.8.tgz#2c66c497204a07f33901a82a8ba527988c4a8736"
+  integrity sha512-o9iM2eTePg7zrZQNoC80Dgljvz53u6MT0EPeBshRKipEl2K3825mthxQCGsYkHob7pFZ/VCwKXMJJ5qa8Z44EA==
 
 ajv@^6.14.0:
   version "6.15.0"
@@ -2574,10 +2594,10 @@ ini@^4.1.1:
   resolved "https://registry.yarnpkg.com/ini/-/ini-4.1.3.tgz#4c359675a6071a46985eb39b14e4a2c0ec98a795"
   integrity sha512-X7rqawQBvfdjS10YU1y1YVreA3SsLrW9dX2CewP2EbBJM4ypVNLDkO5y04gejPwKIY9lR+7r9gn3rFPt/kmWFg==
 
-ionicons@^8.0.13, ionicons@^8.1.0:
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/ionicons/-/ionicons-8.1.0.tgz#b800f612ea846cc6983bd78a18e3f05ccf7efaa5"
-  integrity sha512-XSM2gYWTXxSYTwjmKWAoy4yR7AbAFDjpc5ZIivAiGXskM0fe5CdMPfs6InQRUcrYtVb2WZ/0HQ1/jeh3JW78SA==
+ionicons@^8.0.13, ionicons@^8.1.1:
+  version "8.1.1"
+  resolved "https://registry.yarnpkg.com/ionicons/-/ionicons-8.1.1.tgz#9352cb2095ea38caf11aac97c70a566b78ce1071"
+  integrity sha512-VJjbZjjyzFmI0MAtlUKRprLpD4MbGbwcijk2aduu/a3jhGhlSUC/tQ2wM3p0/SF44/oDFdl0bdZMya3rZxnoyg==
   dependencies:
     "@stencil/core" "^4.43.5"
 
@@ -3433,7 +3453,7 @@ signal-exit@^4.0.1:
   resolved "https://registry.yarnpkg.com/signal-exit/-/signal-exit-4.1.0.tgz#952188c1cbd546070e2dd20d0f41c0ae0530cb04"
   integrity sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==
 
-simple-plist@^1.1.0:
+simple-plist@^1.3.1:
   version "1.3.1"
   resolved "https://registry.yarnpkg.com/simple-plist/-/simple-plist-1.3.1.tgz#16e1d8f62c6c9b691b8383127663d834112fb017"
   integrity sha512-iMSw5i0XseMnrhtIzRb7XpQEXepa9xhWxGUojHBL43SIpQuDQkh3Wpy67ZbDzZVr6EKxvwVChnVpdl8hEVLDiw==
@@ -3782,11 +3802,6 @@ util-deprecate@^1.0.1, util-deprecate@^1.0.2:
   resolved "https://registry.yarnpkg.com/util-deprecate/-/util-deprecate-1.0.2.tgz#450d4dc9fa70de732762fbd2d4a28981419a0ccf"
   integrity sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==
 
-uuid@^7.0.3:
-  version "7.0.3"
-  resolved "https://registry.yarnpkg.com/uuid/-/uuid-7.0.3.tgz#c5c9f2c8cf25dc0a372c4df1441c41f5bd0c680b"
-  integrity sha512-DPSke0pXhTZgoF/d+WSt2QaKMCFSfx7QegxEWT+JOuHF5aWrKEn0G+ztjuJg/gG8/ItK+rbPCD/yNv8yyih6Cg==
-
 vite-node@3.2.4:
   version "3.2.4"
   resolved "https://registry.yarnpkg.com/vite-node/-/vite-node-3.2.4.tgz#f3676d94c4af1e76898c162c92728bca65f7bb07"
@@ -4019,13 +4034,12 @@ ws@~8.20.1:
   resolved "https://registry.yarnpkg.com/ws/-/ws-8.20.1.tgz#91a9ae2b312ccf98e0a85ec499b48cef45ab0ddb"
   integrity sha512-It4dO0K5v//JtTXuPkfEOaI3uUN87iYPnqo/ZzqCoG3g8uhA66QUMs/SrM0YK7/NAu+r4LMh/9dq2A7k+rHs+w==
 
-xcode@^3.0.1:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/xcode/-/xcode-3.0.1.tgz#3efb62aac641ab2c702458f9a0302696146aa53c"
-  integrity sha512-kCz5k7J7XbJtjABOvkc5lJmkiDh8VhjVCGNiqdKCscmVpdVUpEAyXv1xmCLkQJ5dsHqx3IPO4XW+NTDhU/fatA==
+xcode@^4.0.0:
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/xcode/-/xcode-4.0.0.tgz#cbcd6125a712d32478b27ee730afc4db4122b902"
+  integrity sha512-dDaoWzc9EP2fp9FS9PVZUkyvFxY4y1TOV9pcKaKLk++Ei/qb97XDFEVP7GnW7Osii/TzVABJ0jq2F+9/lq0TVA==
   dependencies:
-    simple-plist "^1.1.0"
-    uuid "^7.0.3"
+    simple-plist "^1.3.1"
 
 xml-name-validator@^5.0.0:
   version "5.0.0"
